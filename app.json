@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Remote Finder",
+    "slug": "remote-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.remotefinder.app",
+      "infoPlist": {
+        "NSBluetoothPeripheralUsageDescription": "This app uses Bluetooth to connect to remote tracker tags",
+        "NSLocationWhenInUseUsageDescription": "Location is used to detect which room your remote is in",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Location is used to detect geofencing when remotes leave home"
+      }
+    },
+    "android": {
+      "package": "com.remotefinder.app",
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
